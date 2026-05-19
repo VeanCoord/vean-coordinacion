@@ -309,13 +309,6 @@ footer small {
   display: block;
   padding: 24px;
 }
-
-
-header img {
-    border: 10px solid white;
-    border-radius: 10px;
-}
-
 /* HEADER STYLE*/
 .site-header {
   display: flex;

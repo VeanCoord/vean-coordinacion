@@ -13,9 +13,21 @@ export const preguntas = [
     required: true,
     opciones: [
       { opcion: "Selecciona una opción", valor: "" },
-      { opcion: "Servicio 1", valor: "Servicio 1" },
-      { opcion: "Servicio 2", valor: "Servicio 2" },
-      { opcion: "Servicio 3", valor: "Servicio 3" }
+      { opcion: "Hotelería", valor: "Hotelería" },
+      { opcion: "Centros Comerciales", valor: "Centros Comerciales" },
+      { opcion: "Plantas Industriales", valor: "Plantas Industriales" },
+      { opcion: "Gobierno", valor: "Gobierno" },
+      { opcion: "Desarrollos Verticales", valor: "Desarrollos Verticales" },
+      { opcion: "Tiendas de Autoservicio", valor: "Tiendas de Autoservicio" },
+      { opcion: "Aeropuertos", valor: "Aeropuertos" },
+      { opcion: "Fraccionamientos", valor: "Fraccionamientos" },
+      { opcion: "Hospitales", valor: "Hospitales" },
+      { opcion: "Usos Mixtos", valor: "Usos Mixtos" },
+      { opcion: "BIM-REVIT", valor: "BIM-REVIT" },
+      { opcion: "Mantenimiento Correctivo", valor: "Mantenimiento Correctivo" },
+      { opcion: "Mantenimiento Preventivo", valor: "Mantenimiento Preventivo" },
+      { opcion: "Mantenimiento Oficinas", valor: "Mantenimiento Oficinas" },
+      { opcion: "Mantenimiento Locales", valor: "Mantenimiento Locales" },
     ]
   },
 
