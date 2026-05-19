@@ -21,6 +21,6 @@ export const componentes = [
   { href: "/#hoteleria", label: "Proyectos" },
   { href: "/#bim-revit", label: "Modelado BIM" },
   { href: "/#proyectos-destacados", label: "Obras" },
-  { href: "/#mantenimiento", label: "Mantenimiento" },
+  { href: "/#mantenimiento-integral", label: "Mantenimiento" },
   { href: "/#formulario", label: "Contáctanos", primary: true },
 ];
