@@ -1220,82 +1220,192 @@ import { site } from "../data/site";
       </figure>
     </section>
 
-    <section id="mantenimiento-integral">
-      <figure class="mantenimiento__content">
-        <ImagenResponsive
-          srcDesktop="/media/mantenimiento-integral.webp?width=800"
-          srcMobile="/media/mantenimiento-integral.webp?width=800"
-          alt="Mantenimiento Integral"
-          title="Mantenimiento Integral"
-          width="700"
-          height="800"
-          loading="lazy"
-          decoding="async"
-        />
-        <figcaption>
-          <h2>
-            MANTENIMIENTO INTEGRAL
-          </h2>
-          <p>
-            VEAN realiza servicios de mantenimiento integral correctivo, reparando las averías que se producen por el uso cotidiano en las instalaciones, reformas parciales o totales de oficinas y locales, así como también realizamos mantenimientos preventivos acordados y organizados para mantener en buen estado las instalaciones de los inmuebles.
-          </p>
-          <div class="mantenimiento__cards">
-            <CardElement
-              class="mantenimiento-card"
-              srcDesktop="/media/tecnico.webp?width=500"
-              srcMobile="/media/tecnico.webp?width=500"
-              alt="Correctivo"
-              title="Correctivo"
-              width="42"
-              height="42"
-              h3="Correctivo"
-              h3Class="mantenimiento-card__title"
-              loading="lazy"
-              decoding="async"
-            />
-            <CardElement
-              class="mantenimiento-card"
-              srcDesktop="/media/tecnico.webp?width=500"
-              srcMobile="/media/tecnico.webp?width=500"
-              alt="Preventivo"
-              title="Preventivo"
-              width="42"
-              height="42"
-              h3="Preventivo"
-              h3Class="mantenimiento-card__title"
-              loading="lazy"
-              decoding="async"
-            />
-            <CardElement
-              class="mantenimiento-card"
-              srcDesktop="/media/tecnico.webp?width=500"
-              srcMobile="/media/tecnico.webp?width=500"
-              alt="Oficinas"
-              title="Oficinas"
-              width="42"
-              height="42"
-              h3="Oficinas"
-              h3Class="mantenimiento-card__title"
-              loading="lazy"
-              decoding="async"
-            />
-            <CardElement
-              class="mantenimiento-card"
-              srcDesktop="/media/tecnico.webp?width=500"
-              srcMobile="/media/tecnico.webp?width=500"
-              alt="Locales"
-              title="Locales"
-              width="42"
-              height="42"
-              h3="Locales"
-              h3Class="mantenimiento-card__title"
-              loading="lazy"
-              decoding="async"
-            />
-          </div>
-        <figcaption>
-      </figure>
-    </section>
+<section id="mantenimiento-integral" class="mantenimiento-integral">
+  <div class="mantenimiento-integral__grid">
+
+    <!-- TEXTO IZQUIERDO -->
+    <article class="mantenimiento-integral__info">
+      <h2>
+        MANTENIMIENTO<br />
+        INTEGRAL
+      </h2>
+
+      <p>
+        VEAN realiza servicios de mantenimiento integral correctivo,
+        reparando las averías que se producen por el uso cotidiano
+        en las instalaciones, reformas parciales o totales de oficinas
+        y locales, así como también realizamos mantenimientos
+        preventivos acordados y organizados para mantener en buen
+        estado las instalaciones de los inmuebles.
+      </p>
+
+      <div class="mantenimiento-integral__cards">
+        <div class="servicio-card">
+          <span>🔧</span>
+          <p>Correctivo</p>
+        </div>
+
+        <div class="servicio-card">
+          <span>🗓️</span>
+          <p>Preventivo</p>
+        </div>
+
+        <div class="servicio-card">
+          <span>🏢</span>
+          <p>Oficinas</p>
+        </div>
+
+        <div class="servicio-card">
+          <span>🏪</span>
+          <p>Locales</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- CARRUSEL DERECHO -->
+    <article class="mantenimiento-integral__carousel" data-carousel>
+      <div class="carousel__track" data-carousel-track>
+        <img src="/media/coppel-1.webp" alt="Mantenimiento integral en tienda Coppel" />
+        <img src="/media/coppel-2.webp" alt="Mantenimiento preventivo en tienda Coppel" />
+        <img src="/media/coppel-3.webp" alt="Mantenimiento correctivo en tienda Coppel" />
+        <img src="/media/coppel-4.webp" alt="Servicios integrales para tiendas Coppel" />
+      </div>
+
+      <button class="carousel__btn carousel__btn--prev" type="button" aria-label="Imagen anterior" data-carousel-prev>
+        ‹
+      </button>
+
+      <button class="carousel__btn carousel__btn--next" type="button" aria-label="Imagen siguiente" data-carousel-next>
+        ›
+      </button>
+
+      <div class="carousel__dots" data-carousel-dots>
+        <button class="is-active" type="button" aria-label="Ver imagen 1"></button>
+        <button type="button" aria-label="Ver imagen 2"></button>
+        <button type="button" aria-label="Ver imagen 3"></button>
+        <button type="button" aria-label="Ver imagen 4"></button>
+      </div>
+    </article>
+
+  </div>
+
+  <!-- ESTADOS COPPEL -->
+  <div class="coppel-estados">
+    <div class="coppel-estados__intro">
+      <h3>
+        Mantenimiento<br />
+        en tiendas <span>Coppel</span>
+      </h3>
+
+      <div class="coppel-estados__line"></div>
+
+      <p>
+        Brindamos servicios de mantenimiento integral
+        en tiendas Coppel en los siguientes estados.
+      </p>
+    </div>
+
+    <div class="coppel-estados__grid">
+      <div class="estado-card">
+        <span>⌖</span>
+        <p>Guanajuato</p>
+      </div>
+
+      <div class="estado-card">
+        <span>⌖</span>
+        <p>Michoacán</p>
+      </div>
+
+      <div class="estado-card">
+        <span>⌖</span>
+        <p>San Luis Potosí</p>
+      </div>
+
+      <div class="estado-card">
+        <span>⌖</span>
+        <p>Jalisco</p>
+      </div>
+
+      <div class="estado-card">
+        <span>⌖</span>
+        <p>Zacatecas</p>
+      </div>
+
+      <div class="estado-card">
+        <span>⌖</span>
+        <p>Aguascalientes</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  const carousels = document.querySelectorAll("[data-carousel]");
+
+  carousels.forEach((carousel) => {
+    const track = carousel.querySelector("[data-carousel-track]");
+    const slides = Array.from(track.querySelectorAll("img"));
+    const prevButton = carousel.querySelector("[data-carousel-prev]");
+    const nextButton = carousel.querySelector("[data-carousel-next]");
+    const dotsContainer = carousel.querySelector("[data-carousel-dots]");
+    const dots = Array.from(dotsContainer.querySelectorAll("button"));
+
+    let currentIndex = 0;
+    let autoplay;
+
+    const updateCarousel = () => {
+      track.style.transform = `translateX(-${currentIndex * 100}%)`;
+
+      dots.forEach((dot, index) => {
+        dot.classList.toggle("is-active", index === currentIndex);
+      });
+    };
+
+    const goToSlide = (index) => {
+      currentIndex = index;
+
+      if (currentIndex < 0) {
+        currentIndex = slides.length - 1;
+      }
+
+      if (currentIndex >= slides.length) {
+        currentIndex = 0;
+      }
+
+      updateCarousel();
+    };
+
+    const startAutoplay = () => {
+      autoplay = setInterval(() => {
+        goToSlide(currentIndex + 1);
+      }, 4500);
+    };
+
+    const resetAutoplay = () => {
+      clearInterval(autoplay);
+      startAutoplay();
+    };
+
+    prevButton.addEventListener("click", () => {
+      goToSlide(currentIndex - 1);
+      resetAutoplay();
+    });
+
+    nextButton.addEventListener("click", () => {
+      goToSlide(currentIndex + 1);
+      resetAutoplay();
+    });
+
+    dots.forEach((dot, index) => {
+      dot.addEventListener("click", () => {
+        goToSlide(index);
+        resetAutoplay();
+      });
+    });
+
+    startAutoplay();
+  });
+</script>
 
     <Formulario />
 

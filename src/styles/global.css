@@ -314,8 +314,9 @@ footer small {
   display: flex;
   align-items: center;
   position: relative;
-  background-color: #252223;
-  color: white;
+  background-color: white;
+  color: #252223;
+  border-bottom: 1px solid lightgray;
 }
 
 
@@ -579,8 +580,12 @@ footer small {
 }
 
 .btn {
-  color: white;
+  color: #252223;
   z-index: 2;
+}
+
+.btn:hover {
+  color: white;
 }
 
 .btn:hover::after {
@@ -801,6 +806,7 @@ button.cerrar {
 button.enviar {
   padding: 10px;
   border: 0;
+  color: black;
   filter: drop-shadow(3px 3px 1px lightgray);
   border-radius: 8px;
   background: #f4f4f4;
@@ -1081,6 +1087,14 @@ section {
     background: #252223;
     z-index: 0;
 }
+
+@media (max-width: 768px){
+  #portafolio figcaption::after {
+    top: 100px;
+    bottom: 100px;
+  }
+}
+
 #portafolio small {
   position: absolute;
   z-index: 3;
@@ -2596,5 +2610,284 @@ h3.dato-card__title {
       object-position: bottom;
     }
   }
+
+
+  .mantenimiento-integral {
+    width: 100%;
+    padding: 4rem 0;
+    background: #ffffff;
+  }
+
+  .mantenimiento-integral__grid {
+    display: grid;
+    grid-template-columns: 0.75fr 1.25fr;
+    gap: 3rem;
+    align-items: center;
+  }
+
+  .mantenimiento-integral__info h2 {
+    margin: 0 0 1.5rem;
+    color: #202733;
+    font-size: clamp(2rem, 4vw, 3.4rem);
+    line-height: 0.95;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+  }
+
+  .mantenimiento-integral__info p {
+    max-width: 540px;
+    color: #323844;
+    font-size: 1rem;
+    line-height: 1.7;
+    margin: 0;
+  }
+
+  .mantenimiento-integral__cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(90px, 1fr));
+    gap: 0.75rem;
+    margin-top: 2rem;
+  }
+
+  .servicio-card {
+    background: #ffffff;
+    border: 1px solid rgba(31, 41, 55, 0.08);
+    border-radius: 0.85rem;
+    padding: 1rem 0.75rem;
+    text-align: center;
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+  }
+
+  .servicio-card span {
+    display: block;
+    font-size: 1.6rem;
+    margin-bottom: 0.45rem;
+  }
+
+  .servicio-card p {
+    font-size: 0.9rem;
+    line-height: 1.2;
+    color: #232b36;
+  }
+
+  .mantenimiento-integral__carousel {
+    position: relative;
+    overflow: hidden;
+    min-height: 380px;
+    border-radius: 30px;
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.1);
+  }
+
+  .carousel__track {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s ease;
+  }
+
+  .carousel__track img {
+    width: 100%;
+    min-width: 100%;
+    height: 420px;
+    object-fit: cover;
+    display: block;
+  }
+
+  .carousel__btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 3rem;
+    height: 3rem;
+    border: none;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.9);
+    color: #202733;
+    font-size: 2rem;
+    line-height: 1;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    box-shadow: 0 10px 22px rgba(15, 23, 42, 0.16);
+    transition: transform 0.2s ease, background 0.2s ease;
+    z-index: 2;
+  }
+
+  .carousel__btn:hover {
+    background: #ffffff;
+    transform: translateY(-50%) scale(1.05);
+  }
+
+  .carousel__btn--prev {
+    left: 1.25rem;
+  }
+
+  .carousel__btn--next {
+    right: 1.25rem;
+  }
+
+  .carousel__dots {
+    position: absolute;
+    left: 50%;
+    bottom: 1.25rem;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 0.65rem;
+    z-index: 3;
+  }
+
+  .carousel__dots button {
+    width: 0.65rem;
+    height: 0.65rem;
+    border: none;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.75);
+    cursor: pointer;
+    transition: width 0.3s ease, background 0.3s ease;
+  }
+
+  .carousel__dots button.is-active {
+    width: 1rem;
+    background: #f06423;
+  }
+
+  .coppel-estados {
+    margin-top: 3rem;
+    padding: 3rem 4rem;
+    border-radius: 1.5rem;
+    background: #f8fafc;
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 3rem;
+    align-items: center;
+    box-shadow: 0 18px 45px rgba(15, 23, 42, 0.06);
+  }
+
+  .coppel-estados__intro h3 {
+    margin: 0;
+    color: #202733;
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    line-height: 1.1;
+    font-weight: 800;
+  }
+
+  .coppel-estados__intro h3 span {
+    color: #1e6bc8;
+  }
+
+  .coppel-estados__line {
+    width: 2rem;
+    height: 3px;
+    background: #f06423;
+    margin: 1rem 0 1.3rem;
+  }
+
+  .coppel-estados__intro p {
+    margin: 0;
+    max-width: 360px;
+    color: #343b46;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  .coppel-estados__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem 1.5rem;
+  }
+
+  .estado-card {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    height: 40px;
+    padding: 0.9rem 1.2rem;
+    background: #ffffff;
+    border-radius: 0.85rem;
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+  }
+
+  .estado-card span {
+    color: #1e6bc8;
+    font-size: 40px;
+    line-height: 1;
+    font-weight: 700;
+  }
+
+  .estado-card p {
+    margin: 0;
+    color: #252d38;
+    font-size: 0.95rem;
+    font-weight: 500;
+  }
+
+  @media (max-width: 1024px) {
+    .mantenimiento-integral__grid,
+    .coppel-estados {
+      grid-template-columns: 1fr;
+    }
+
+    .mantenimiento-integral__carousel {
+      min-height: 340px;
+    }
+
+    .carousel__track img {
+      height: 360px;
+    }
+
+    .coppel-estados {
+      padding: 2.5rem;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .coppel-estados__intro {
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    article.mantenimiento-integral__info {
+      text-align: center;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .mantenimiento-integral {
+      padding: 3rem 0;
+    }
+
+    .mantenimiento-integral__grid {
+      gap: 2rem;
+    }
+
+    .mantenimiento-integral__cards {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .carousel__track img {
+      height: 280px;
+    }
+
+    .carousel__btn {
+      width: 2.5rem;
+      height: 2.5rem;
+      font-size: 1.7rem;
+    }
+
+    .coppel-estados {
+      padding: 2rem 1.25rem;
+      margin-top: 2rem;
+    }
+
+    .coppel-estados__grid {
+      grid-template-columns: 1fr;
+      gap: 0.85rem;
+    }
+  }
+
 
 

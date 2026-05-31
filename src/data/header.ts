@@ -1,7 +1,7 @@
 import { site } from "./site";
 
 export const logoHeader = {
-    logo: "/media/logo-white.webp",
+    logo: "/media/logo-light.webp",
     ancho: 100,
     alto: "47",
     resolucion: 1000,
